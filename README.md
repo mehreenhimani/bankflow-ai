@@ -162,11 +162,11 @@ Architecture:
 
 **Mehreen Himani** - Senior AI Product Manager
 
-- 13+ years in regulated financial services (UBS, Standard Chartered, Credit Suisse, Capgemini)
+- 13+ years in regulated financial services (UBS, Standard Chartered, Credit Suisse)
 - Specialized in AI/ML product management, AML compliance, post-trade settlements
 - CSPO | AI Product Manager certified
 
-Portfolio: [mehreens-ai-story.lovable.app](https://mehreens-ai-story.lovable.app)
+
 
 ## License
 
